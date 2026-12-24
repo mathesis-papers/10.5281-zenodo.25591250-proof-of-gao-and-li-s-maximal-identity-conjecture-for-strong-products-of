@@ -5,13 +5,15 @@
 We prove Gao and Li's Conjecture 6.2 (arXiv:2008.10079v1, §6, p. 23) by bounding the exponent of the sandpile group. For 2 ≤ i ≤ j, the maximal stable configuration on P_i ⊠ P_j is the recurrent identity for every sink exactly when i = 2 and either j = 2 or j ≡ 1 mod 3. Gao and Li proved the two-row case. For 3 ≤ i ≤ j, even attaching a leaf at any vertex cannot produce a common recurrent identity.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25591251](https://doi.org/10.5281/zenodo.25591251)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25591250](https://doi.org/10.5281/zenodo.25591250)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [gao-li-2020-conjecture-6-2](https://mathesis-omega-research.apps.chrono-ai.fun/papers/gao-li-2020-conjecture-6-2?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Proof of Gao and Li's maximal identity conjecture for strong products of paths. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/gao-li-2020-conjecture-6-2?version=3
+Haobo Ma, Wenlin Zhang (2026). Proof of Gao and Li's maximal identity conjecture for strong products of paths. Mathesis, version 3. https://doi.org/10.5281/zenodo.25591251
 
 ## Statement progress
 
